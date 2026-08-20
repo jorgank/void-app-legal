@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOID — Terms &amp; Privacy</title>
+<style>
+  :root {
+    --bg: #08080a;
+    --bg-raised: #111114;
+    --border: rgba(255,255,255,0.08);
+    --text: #f5f5f7;
+    --text-dim: rgba(245,245,247,0.62);
+    --text-faint: rgba(245,245,247,0.36);
+    --accent: #5a94ff;
+    --accent-soft: rgba(90,148,255,0.14);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-image:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(90,148,255,0.16), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 100% 10%, rgba(90,148,255,0.08), transparent 55%);
+    background-attachment: fixed;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 72px 24px 96px;
+  }
+
+  header.hero {
+    margin-bottom: 48px;
+  }
+
+  .wordmark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: var(--text-faint);
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .wordmark .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+  }
+
+  h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+    margin: 0 0 14px;
+  }
+
+  .lede {
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--text-dim);
+    margin: 0 0 18px;
+    max-width: 54ch;
+  }
+
+  .updated {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--text-faint);
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 100px;
+  }
+
+  nav.toc {
+    margin: 40px 0 8px;
+    padding: 20px 22px;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+  }
+
+  nav.toc p {
+    margin: 0 0 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+  }
+
+  nav.toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 20px;
+  }
+
+  nav.toc a {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.9;
+    border-bottom: 1px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+
+  nav.toc a:hover {
+    color: var(--text);
+    border-color: var(--border);
+  }
+
+  section.entry {
+    padding: 30px 0;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 24px;
+  }
+
+  section.entry:last-of-type {
+    border-bottom: none;
+  }
+
+  section.entry h2 {
+    font-size: 19px;
+    font-weight: 650;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  section.entry h2 .idx {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 2px 7px;
+    letter-spacing: 0.02em;
+  }
+
+  section.entry p {
+    font-size: 15.5px;
+    line-height: 1.68;
+    color: var(--text-dim);
+    margin: 0;
+  }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 12.5px;
+    color: var(--text-faint);
+    line-height: 1.8;
+    margin: 0;
+  }
+
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 560px) {
+    .wrap { padding: 48px 18px 72px; }
+    h1 { font-size: 30px; }
+    nav.toc ol { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <div class="wordmark"><span class="dot"></span> V O I D</div>
+      <h1>Terms &amp; Privacy</h1>
+      <p class="lede">Simple, transparent principles that protect your experience and your data.</p>
+      <span class="updated">Last updated August 19, 2026</span>
+    </header>
+
+    <nav class="toc">
+      <p>On this page</p>
+      <ol>
+        <li><a href="#use">1. Use of the app</a></li>
+        <li><a href="#account">2. Your account</a></li>
+        <li><a href="#subscription">3. Free plan &amp; Premium</a></li>
+        <li><a href="#data">4. Your data &amp; storage</a></li>
+        <li><a href="#feedback">5. Feedback</a></li>
+        <li><a href="#notifications">6. Notifications</a></li>
+        <li><a href="#widgets">7. Widgets</a></li>
+        <li><a href="#deleting">8. Deleting your data</a></li>
+        <li><a href="#changes">9. Changes to these terms</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section class="entry" id="use">
+        <h2><span class="idx">01</span> Use of the app</h2>
+        <p>VOID helps you track habits, run focused timer sessions, and view your progress, streaks, and achievements over time. By using the app, you agree to use it responsibly and only for personal, lawful purposes.</p>
+      </section>
+
+      <section class="entry" id="account">
+        <h2><span class="idx">02</span> Your account</h2>
+        <p>To sync your habits across your devices, VOID uses an account, created with an email address, Sign in with Apple, or Sign in with Google. Your account is used only to identify and secure your data — it is never used for marketing.</p>
+      </section>
+
+      <section class="entry" id="subscription">
+        <h2><span class="idx">03</span> Free plan &amp; Premium subscription</h2>
+        <p>VOID is free to use with up to 3 habits. A VOID Premium subscription (billed monthly or annually) unlocks unlimited habits, Home Screen widgets, the full Progress view, and theme customization. Payment is charged to your Apple ID when you subscribe, and subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription at any time in Settings → Apple ID → Subscriptions on your device — VOID cannot process cancellations or refunds directly, as all billing is handled by Apple.</p>
+      </section>
+
+      <section class="entry" id="data">
+        <h2><span class="idx">04</span> Your data &amp; where it's stored</h2>
+        <p>Any information you add to VOID — habit names, progress, challenges, and profile details — is stored securely in our database, hosted with Supabase, so it can sync across your devices and be restored if you get a new one. Widget data (a lightweight snapshot of today's habits) is stored locally on your device only, shared privately between VOID and its widgets, and is never sent to our servers separately. Your data is kept tied to your account and is never sold or shared with advertisers or other third parties.</p>
+      </section>
+
+      <section class="entry" id="feedback">
+        <h2><span class="idx">05</span> Feedback</h2>
+        <p>Sending feedback from within VOID opens your device's own mail app with a message addressed to us. The app itself does not collect or store this on our servers — it's sent directly from you to our inbox, the same as any other email you write.</p>
+      </section>
+
+      <section class="entry" id="notifications">
+        <h2><span class="idx">06</span> Notifications</h2>
+        <p>If enabled, notifications are used to remind and motivate you about your habits. You can adjust or disable these at any time from within the app.</p>
+      </section>
+
+      <section class="entry" id="widgets">
+        <h2><span class="idx">07</span> Widgets</h2>
+        <p>VOID's Home Screen widgets (a Premium feature) display a snapshot of your habits and progress directly on your Home Screen. This data updates only on your device and follows the same privacy protections as the rest of the app.</p>
+      </section>
+
+      <section class="entry" id="deleting">
+        <h2><span class="idx">08</span> Deleting your data</h2>
+        <p>You can permanently delete your account at any time from within the app. This removes your habits, challenges, progress, and profile data from our database and cannot be undone. Deleting your account does not automatically cancel an active subscription — cancel that separately in Settings → Apple ID → Subscriptions.</p>
+      </section>
+
+      <section class="entry" id="changes">
+        <h2><span class="idx">09</span> Changes to these terms</h2>
+        <p>These terms may be updated as VOID evolves. We'll post any changes on this page, and continued use of the app after updates means you accept the revised version.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        By using VOID, you agree to these terms.<br>
+        Questions? Contact us at <a href="mailto:void.developer@yahoo.com">void.developer@yahoo.com</a><br>
+        © 2026 VOID
+      </p>
+    </footer>
+
+  </div>
+</body>
+</html>
